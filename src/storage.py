@@ -10,7 +10,7 @@ def init_db():
         CREATE TABLE IF NOT EXISTS leads (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             name TEXT, email TEXT, company TEXT,
-            job_title TEXT, message TEXT,
+            job_title TEXT, message TEXT, phone TEXT,
             lead_score INTEGER, industry TEXT,
             business_need TEXT, recommended_action TEXT,
             reasoning TEXT,
