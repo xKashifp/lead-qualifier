@@ -10,7 +10,7 @@ def score_color(score):
 def export_csv():
     rows = fetch_all()
     path = "output/results.csv"
-    with open(path, "w", newline="") as f:
+    with open(path, "w", newline="", encoding="utf-8") as f:
         if not rows: return
         writer = csv.DictWriter(f, fieldnames=rows[0].keys())
         writer.writeheader()
@@ -26,7 +26,7 @@ def export_html():
         <div class="card">
           <div class="score" style="color:{color}">{r['lead_score']}</div>
           <div class="info">
-            <strong>{r['name']}</strong> — {r['company']}<br>
+            <strong>{r['name']}</strong> - {r['company']}<br>
             <span class="tag">{r['industry']}</span>
             <span class="tag action">{r['recommended_action']}</span><br>
             <em>{r['business_need']}</em><br>
@@ -48,12 +48,12 @@ def export_html():
   .action {{ background: #eff6ff; color: #1d4ed8; }}
   small {{ color: #6b7280; }}
 </style></head><body>
-<h1>Lead Qualification Report — {len(rows)} leads</h1>
+<h1>Lead Qualification Report - {len(rows)} leads</h1>
 {cards}
 </body></html>"""
 
     path = "output/report.html"
     Path("output").mkdir(exist_ok=True)
-    with open(path, "w") as f:
+    with open(path, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"[reporter] HTML report saved → {path}") 
+    print(f"[reporter] HTML report saved - {path}")
