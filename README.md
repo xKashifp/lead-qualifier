@@ -126,7 +126,7 @@ Built by Kashif — submitted as part of the AI Lead Qualification Automation as
 '@
 
 # Update remote URL
-git remote set-url origin https://github.com/xKashifp/salessignal.git
+git remote set-url origin https://github.com/xKashifp/SalesSignal.git
 
 # Stage, commit and push everything
 git add .
@@ -134,5 +134,5 @@ git commit -m "Rebrand to SalesSignal + final README"
 git push
 
 Write-Host ""
-Write-Host "Done! Repo live at https://github.com/xKashifp/salessignal"
+Write-Host "Done! Repo live at https://github.com/xKashifp/SalesSignal"
 
